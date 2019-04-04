@@ -5,8 +5,8 @@ Current examples in the repository:
 * Surface Materials (wireframe, solid color, vertex colors, textures)
 * Transparent Cubes (transparent materials; front & back side rendering)
 * Surface Geometries
-** 2D: Quad, Circle, Ring, Polygon
-** 3D: Box, Sphere, Cylinder, Cone, Pyramid, Prism, Torus, Octahedron, Icosahedron, Tubes (around curves)
+  - 2D: Quad, Circle, Ring, Polygon
+  - 3D: Box, Sphere, Cylinder, Cone, Pyramid, Prism, Torus, Octahedron, Icosahedron, Tubes (around curves)
 * Helpers (Directional Light, Grid, Axes, Bounding Box, Vertex Normals) 
 * Hierarchy (adding meshes to other meshes for relative positioning)
 * Point Materials (adding an image at each vertex position, with or without attenuation)
